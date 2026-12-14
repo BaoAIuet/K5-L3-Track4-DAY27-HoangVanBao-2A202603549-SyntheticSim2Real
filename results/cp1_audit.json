@@ -1,0 +1,91 @@
+{
+  "honest_split_metrics": {
+    "overall": {
+      "precision": 0.944444,
+      "recall": 0.888889,
+      "f1": 0.915825,
+      "count": 612
+    },
+    "per_slice": {
+      "day_clear": {
+        "precision": 0.967033,
+        "recall": 0.977778,
+        "f1": 0.972376,
+        "count": 360
+      },
+      "day_occluded": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "count": 72
+      },
+      "night_clear": {
+        "precision": 0.965517,
+        "recall": 0.933333,
+        "f1": 0.949153,
+        "count": 60
+      },
+      "night_rain": {
+        "precision": 0.780488,
+        "recall": 0.533333,
+        "f1": 0.633663,
+        "count": 120
+      }
+    },
+    "macro_recall": 0.861111
+  },
+  "leaky_split_metrics": {
+    "overall": {
+      "precision": 0.971963,
+      "recall": 0.962963,
+      "f1": 0.967442,
+      "count": 432
+    },
+    "per_slice": {
+      "day_clear": {
+        "precision": 0.972414,
+        "recall": 0.979167,
+        "f1": 0.975779,
+        "count": 288
+      },
+      "day_occluded": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1": 1.0,
+        "count": 56
+      },
+      "night_clear": {
+        "precision": 0.954545,
+        "recall": 0.954545,
+        "f1": 0.954545,
+        "count": 44
+      },
+      "night_rain": {
+        "precision": 0.947368,
+        "recall": 0.818182,
+        "f1": 0.878049,
+        "count": 44
+      }
+    },
+    "macro_recall": 0.937973
+  },
+  "night_rain_optimism_gap": 0.284848,
+  "honest_leakage_check": {
+    "shared_scene_count": 0,
+    "leaked_val_frames": 0,
+    "leaked_val_ratio": 0.0,
+    "has_leakage": false
+  },
+  "leaky_leakage_check": {
+    "shared_scene_count": 216,
+    "leaked_val_frames": 432,
+    "leaked_val_ratio": 1.0,
+    "has_leakage": true
+  },
+  "group_scene_split_check": {
+    "shared_scene_count": 0,
+    "leaked_val_frames": 0,
+    "leaked_val_ratio": 0.0,
+    "has_leakage": false
+  }
+}
